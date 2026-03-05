@@ -63,9 +63,23 @@ python3 -m http.server 8080
 
 ## Características técnicas
 
-- **Diseño responsivo** — Se adapta a dispositivos móviles y tabletas (media queries a 768px).
+- **Diseño responsivo** — Se adapta a todos los dispositivos mediante 5 breakpoints (ver tabla abajo).
 - **Scroll suave** — Navegación fluida entre secciones con `scrollIntoView`.
 - **Modales interactivos** — Se abren con animación, se cierran con clic fuera o tecla Escape.
 - **Formulario de contacto** — Validación HTML5, mensaje de éxito con animación y reinicio automático.
 - **Fondos diagonales** — Efecto visual con `clip-path` en las secciones de características.
 - **Sin dependencias** — Proyecto completamente estático, sin frameworks ni herramientas de build.
+
+## Media Queries (Diseño responsivo)
+
+La página utiliza 5 breakpoints para adaptarse a cualquier tamaño de pantalla:
+
+| Breakpoint | Dispositivo | Ajustes principales |
+|---|---|---|
+| **1280px en adelante** | Monitores y pantallas grandes | Padding amplio (10%), tipografía más grande |
+| **921px – 1279px** | Laptops y pantallas medianas | Gaps e imágenes ligeramente reducidos |
+| **769px – 920px** | Tablets en horizontal | Tamaños intermedios, tarjetas más compactas |
+| **481px – 768px** | Tablets en vertical | Layout en columna, secciones apiladas, precios en lista |
+| **480px o menos** | Móviles | Todo en columna, textos y botones más pequeños, footer centrado, modales adaptados |
+
+Cada breakpoint ajusta de forma progresiva: tamaños de fuente, padding, gaps, dirección del layout, clip-paths diagonales, tamaño de imágenes y ventanas modales.

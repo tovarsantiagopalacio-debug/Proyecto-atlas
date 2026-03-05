@@ -736,15 +736,217 @@ a {
 }
 
 /* === Diseño responsivo === */
-@media (max-width: 768px) {
+
+/* Pantallas grandes (1280px en adelante) */
+@media (min-width: 1280px) {
+  .hero {
+    padding: 0 10%;
+  }
+
+  .features {
+    padding: 100px 10%;
+  }
+
+  .look-inside {
+    padding: 100px 10%;
+  }
+
+  .safe-reliable {
+    padding: 100px 10%;
+  }
+
+  .pricing {
+    padding: 100px 10%;
+  }
+
+  .clients {
+    padding: 60px 10%;
+  }
+
+  .contact {
+    padding: 100px 10% 0;
+  }
+
+  .hero-content h1 {
+    font-size: 3.2rem;
+  }
+
+  .hero-content {
+    max-width: 620px;
+  }
+
+  .features h2,
+  .pricing h2 {
+    font-size: 2.1rem;
+  }
+
+  .look-content h2,
+  .safe-content h2 {
+    font-size: 2.3rem;
+  }
+}
+
+/* Laptops y pantallas medianas (921px a 1279px) */
+@media (min-width: 921px) and (max-width: 1279px) {
+  .hero {
+    padding: 0 7%;
+  }
+
+  .hero-content h1 {
+    font-size: 2.6rem;
+  }
+
+  .hero-content {
+    max-width: 540px;
+  }
+
+  .features-grid {
+    gap: 40px;
+  }
+
+  .look-image img {
+    max-width: 420px;
+  }
+
+  .safe-image img {
+    max-width: 380px;
+  }
+
+  .pricing-grid {
+    gap: 20px;
+  }
+}
+
+/* Tablets en horizontal (769px a 920px) */
+@media (min-width: 769px) and (max-width: 920px) {
+  .hero {
+    padding: 0 5%;
+    min-height: 420px;
+  }
+
+  .hero-content h1 {
+    font-size: 2.2rem;
+  }
+
+  .hero-content {
+    max-width: 480px;
+    padding: 40px 0 60px;
+  }
+
+  .hero-content p {
+    font-size: 0.9rem;
+  }
+
+  .features {
+    padding: 60px 5%;
+  }
+
+  .features h2 {
+    font-size: 1.6rem;
+    margin-bottom: 40px;
+  }
+
+  .features-grid {
+    gap: 30px;
+  }
+
+  .feature-card {
+    max-width: 220px;
+  }
+
+  .look-inside,
+  .safe-reliable {
+    padding: 60px 5%;
+    gap: 30px;
+  }
+
+  .look-content h2,
+  .safe-content h2 {
+    font-size: 1.7rem;
+  }
+
+  .look-image img {
+    max-width: 360px;
+  }
+
+  .safe-image img {
+    max-width: 340px;
+  }
+
+  .pricing {
+    padding: 70px 5%;
+  }
+
+  .pricing h2 {
+    font-size: 1.6rem;
+  }
+
+  .pricing-grid {
+    gap: 16px;
+  }
+
+  .pricing-card {
+    padding: 30px 20px;
+    min-width: 200px;
+  }
+
+  .contact {
+    padding: 60px 5% 0;
+  }
+
+  .contact-inner {
+    gap: 40px;
+  }
+}
+
+/* Tablets en vertical (481px a 768px) */
+@media (min-width: 481px) and (max-width: 768px) {
+  .hero {
+    padding: 0 5%;
+    min-height: 380px;
+  }
+
   .hero-content h1 {
     font-size: 2rem;
+  }
+
+  .hero-content {
+    padding: 30px 0 50px;
+  }
+
+  .hero-content p {
+    font-size: 0.88rem;
+    margin-bottom: 24px;
+  }
+
+  .features {
+    padding: 50px 5%;
+  }
+
+  .features h2 {
+    font-size: 1.5rem;
+    margin-bottom: 36px;
+  }
+
+  .features-grid {
+    gap: 24px;
+  }
+
+  .feature-card {
+    max-width: 200px;
+    min-width: 160px;
+  }
+
+  .feature-icon {
+    width: 75px;
+    height: 75px;
   }
 
   .look-inside,
   .safe-reliable {
     flex-direction: column;
-    padding: 60px 5%;
+    padding: 50px 5%;
+    gap: 30px;
   }
 
   .look-inside::before {
@@ -755,9 +957,33 @@ a {
     clip-path: polygon(0 45%, 100% 0, 100% 100%, 0% 100%);
   }
 
+  .look-content,
+  .safe-content {
+    max-width: 100%;
+  }
+
+  .look-content h2,
+  .safe-content h2 {
+    font-size: 1.6rem;
+  }
+
   .look-image,
   .safe-image {
     justify-content: center;
+  }
+
+  .look-image img,
+  .safe-image img {
+    max-width: 100%;
+  }
+
+  .pricing {
+    padding: 50px 5%;
+  }
+
+  .pricing h2 {
+    font-size: 1.5rem;
+    margin-bottom: 36px;
   }
 
   .pricing-grid {
@@ -765,15 +991,238 @@ a {
     align-items: center;
   }
 
+  .pricing-card {
+    max-width: 360px;
+    width: 100%;
+  }
+
   .pricing-featured {
     transform: scale(1);
+  }
+
+  .clients {
+    padding: 40px 5%;
+  }
+
+  .clients-logos {
+    gap: 30px;
+  }
+
+  .clients-logos img {
+    height: 28px;
+  }
+
+  .contact {
+    padding: 50px 5% 0;
+  }
+
+  .contact-inner {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .form-row {
+    flex-direction: column;
+  }
+}
+
+/* Móviles (480px o menos) */
+@media (max-width: 480px) {
+  .hero {
+    padding: 0 4%;
+    min-height: 340px;
+  }
+
+  .navbar {
+    padding: 16px 0;
+  }
+
+  .navbar .logo img {
+    height: 32px;
+  }
+
+  .btn {
+    padding: 10px 20px;
+    font-size: 0.82rem;
+  }
+
+  .hero-content h1 {
+    font-size: 1.65rem;
+  }
+
+  .hero-content {
+    padding: 20px 0 40px;
+  }
+
+  .hero-content p {
+    font-size: 0.84rem;
+    margin-bottom: 20px;
+  }
+
+  .features {
+    padding: 40px 4%;
+  }
+
+  .features h2 {
+    font-size: 1.3rem;
+    margin-bottom: 28px;
+  }
+
+  .features-grid {
+    flex-direction: column;
+    align-items: center;
+    gap: 32px;
+  }
+
+  .feature-card {
+    max-width: 280px;
+  }
+
+  .feature-icon {
+    width: 70px;
+    height: 70px;
+  }
+
+  .feature-card h3 {
+    font-size: 1rem;
+  }
+
+  .feature-card p {
+    font-size: 0.82rem;
+  }
+
+  .look-inside,
+  .safe-reliable {
+    flex-direction: column;
+    padding: 40px 4%;
+    gap: 24px;
+  }
+
+  .look-inside::before {
+    clip-path: polygon(0 0, 100% 0, 100% 50%, 0% 100%);
+  }
+
+  .safe-reliable::after {
+    clip-path: polygon(0 50%, 100% 0, 100% 100%, 0% 100%);
+  }
+
+  .look-content,
+  .safe-content {
+    max-width: 100%;
+  }
+
+  .look-content h2,
+  .safe-content h2 {
+    font-size: 1.4rem;
+  }
+
+  .look-content p,
+  .safe-content p {
+    font-size: 0.85rem;
+  }
+
+  .look-image,
+  .safe-image {
+    justify-content: center;
+  }
+
+  .look-image img,
+  .safe-image img {
+    max-width: 100%;
+  }
+
+  .pricing {
+    padding: 40px 4%;
+  }
+
+  .pricing h2 {
+    font-size: 1.3rem;
+    margin-bottom: 28px;
+  }
+
+  .pricing-grid {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .pricing-card {
+    max-width: 100%;
+    width: 100%;
+    padding: 28px 20px;
+  }
+
+  .pricing-featured {
+    transform: scale(1);
+  }
+
+  .pricing-card .price {
+    font-size: 2.8rem;
+  }
+
+  .clients {
+    padding: 30px 4%;
+  }
+
+  .clients-logos {
+    gap: 20px;
+  }
+
+  .clients-logos img {
+    height: 24px;
+  }
+
+  .contact {
+    padding: 40px 4% 0;
+  }
+
+  .contact-inner {
+    flex-direction: column;
+    gap: 24px;
+    padding-bottom: 40px;
+  }
+
+  .contact-info h2 {
+    font-size: 1.5rem;
+  }
+
+  .contact-form {
+    min-width: auto;
   }
 
   .form-row {
     flex-direction: column;
   }
 
-  .contact-inner {
+  .footer-bottom {
     flex-direction: column;
+    text-align: center;
+    gap: 10px;
+    padding: 16px 0;
+  }
+
+  .footer-bottom p {
+    font-size: 0.75rem;
+  }
+
+  .social-icons {
+    justify-content: center;
+  }
+
+  .modal-box {
+    padding: 28px 20px;
+  }
+
+  .modal-box h2 {
+    font-size: 1.25rem;
+  }
+
+  .modal-box p {
+    font-size: 0.85rem;
+  }
+
+  .modal-box ul li {
+    font-size: 0.83rem;
+    padding: 8px 0;
   }
 }
